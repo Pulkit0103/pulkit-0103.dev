@@ -14,7 +14,7 @@ import { siteConfig } from "@/config/site";
 
 export default function Home() {
   return (
-    <main>
+    <main id="main-content">
       <Navbar />
       <Hero />
       <About />

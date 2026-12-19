@@ -59,6 +59,7 @@ Everything user-facing lives in **`src/config/site.ts`**:
 | ------------------------ | ------------------------------------------------- |
 | `name`, `initials`, `tagline`, `roles` | Hero identity + cycling role animation |
 | `email`, `linkedin`, `github`, `twitter` | Social + contact links                 |
+| `url`                    | Canonical origin — drives OG tags, sitemap, JSON-LD |
 | `resumeUrl`              | Resume download link — Google Drive (primary)    |
 | `resumeLocalUrl`         | Self-hosted fallback PDF, built by CI from `resume/` |
 | `photo`                  | Path to profile photo in `/public`               |

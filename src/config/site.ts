@@ -19,6 +19,10 @@ export const siteConfig = {
   github: "https://github.com/Pulkit0103",
   twitter: "",
 
+  // Canonical origin — used for metadata, OG tags, sitemap and JSON-LD.
+  // Change this one line when the custom domain goes live.
+  url: "https://pulkit-0103.vercel.app",
+
   // ── Resume ────────────────────────────────────────────────────────────────
   // Google Drive is the primary download source and takes priority over the
   // self-hosted copy. Direct-download form (uc?export=download) so the button
